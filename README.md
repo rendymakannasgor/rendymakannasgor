@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.gif" width="100%" alt="Profile Banner" />
+  <img src="./banner.gif" width="55%" alt="Profile Banner" />
 </div>
 
 <div align="center">
@@ -21,10 +21,10 @@
 
 ```java
 public class RendyGilangAfkara extends InformaticsStudent {
-    String university  = "Universitas Esa Unggul";
-    String faculty     = "Fakultas Ilmu Komputer";
-    String major       = "Teknik Informatika";
-    String[] languages = {"C++", "Java", "Python"};
+    String university   = "Universitas Esa Unggul";
+    String faculty      = "Fakultas Ilmu Komputer";
+    String major        = "Teknik Informatika";
+    String[] languages  = {"C++", "Java", "Python"};
     String currentFocus = "Object-Oriented Programming (OOP) & Data Structures";
     String careerGoal   = "Backend Developer";
 
@@ -32,3 +32,49 @@ public class RendyGilangAfkara extends InformaticsStudent {
         System.out.println("Code, Debug, Learn, Repeat 🚀");
     }
 }
+```
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<br/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+
+</div>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rendymakannasgor&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rendymakannasgor&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=rendymakannasgor&theme=tokyonight&hide_border=true" />
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+  <a href="https://github.com/rendymakannasgor"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://instagram.com/USERNAME_KAMU"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="mailto:EMAIL_KAMU@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" alt="Footer" />
+</div>
