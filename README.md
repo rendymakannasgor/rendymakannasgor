@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/header.jpg" width="100%" alt="Header" />
+  <img src="./header.jpg" width="100%" alt="Header" />
 </div>
 
 <div align="center">
@@ -88,6 +88,14 @@
 
 ---
 
+## 🏆 Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=rendymakannasgor&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" />
+</div>
+
+---
+
 ## 🤝 Connect With Me
 
 <div align="center">
@@ -100,5 +108,5 @@
 <br/>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" alt="Footer" />
+  <img src="./footer.jpg" width="100%" alt="Footer" />
 </div>
