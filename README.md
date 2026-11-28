@@ -36,47 +36,32 @@ public class RendyGilangAfkara extends InformaticsStudent {
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Skills
 
 <div align="center">
-
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<br/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-
+  <img src="https://skillicons.dev/icons?i=cpp,java,python,git,github,vscode" alt="Skills" />
 </div>
 
 ---
 
 ## 📊 GitHub Stats
 
-<table align="center">
-  <tr>
-    <td valign="top" width="50%">
-      <img height="180" src="https://github-readme-stats.vercel.app/api?username=rendymakannasgor&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-    </td>
-    <td valign="top" width="50%">
-      <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rendymakannasgor&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" />
-    </td>
-  </tr>
-</table>
-
 <div align="center">
-  <img width="97%" src="https://streak-stats.demolab.com/?user=rendymakannasgor&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=rendymakannasgor&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" alt="GitHub Stats" />
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rendymakannasgor&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000&langs_count=6" alt="Top Languages" />
+  <br/>
+  <img src="https://streak-stats.demolab.com/?user=rendymakannasgor&theme=tokyonight&hide_border=true&background=00000000" alt="GitHub Streak" />
 </div>
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Socials
 
 <div align="center">
-  <a href="https://github.com/rendymakannasgor"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://instagram.com/rend4yy"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="mailto:regika.unisole@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/rendymakannasgor"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
+  <a href="https://instagram.com/rend4yy"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" /></a>
+  <a href="mailto:regika.unisole@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" /></a>
 </div>
 
 <br/>
