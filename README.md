@@ -54,12 +54,16 @@ public class RendyGilangAfkara extends InformaticsStudent {
 
 ## 📊 GitHub Stats
 
-<div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=rendymakannasgor&show_icons=true&theme=tokyonight&hide_border=true&card_width=420" alt="GitHub Stats" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rendymakannasgor&layout=compact&theme=tokyonight&hide_border=true&card_width=420" alt="Top Languages" />
-</div>
-
-<br/>
+<table align="center">
+  <tr>
+    <td valign="top" width="50%">
+      <img height="180" src="https://github-readme-stats.vercel.app/api?username=rendymakannasgor&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+    </td>
+    <td valign="top" width="50%">
+      <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rendymakannasgor&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" />
+    </td>
+  </tr>
+</table>
 
 <div align="center">
   <img width="97%" src="https://streak-stats.demolab.com/?user=rendymakannasgor&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
