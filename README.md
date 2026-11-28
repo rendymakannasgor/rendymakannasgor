@@ -1,20 +1,17 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=140&section=header&text=Rendy%20Gilang%20Afkara&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Informatics%20Engineering%20Student&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Header" />
+  <img src="./assets/header.jpg" width="100%" alt="Header" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Hi+there!+I'm+Rendy+%F0%9F%91%8B;Computer+Science+Student+%40+Esa+Unggul;C%2B%2B+%7C+Java+%7C+Python;Learning+something+new+every+day+%F0%9F%9A%80" alt="Typing SVG" />
-</div>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=rendymakannasgor&label=Profile+Views&color=38bdf8&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/rendymakannasgor?style=for-the-badge&logo=github&color=0ea5e9" alt="Followers" />
+  <h1>Rendy Gilang Afkara</h1>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Hi+there!+I'm+Rendy+%F0%9F%91%8B;Informatics+Engineering+Student+%40+Esa+Unggul;C%2B%2B+%7C+Java+%7C+Python;Learning+something+new+every+day+%F0%9F%9A%80" alt="Typing SVG" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./banner.gif" alt="Profile Banner" width="35%" />
+  <img src="https://komarev.com/ghpvc/?username=rendymakannasgor&label=Profile+Views&color=38bdf8&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/rendymakannasgor?style=for-the-badge&logo=github&color=0ea5e9" alt="Followers" />
 </div>
 
 ---
@@ -87,22 +84,6 @@
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=rendymakannasgor&theme=tokyo-night&hide_border=true&area=true" width="95%" />
-</div>
-
----
-
-## 🏆 Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rendymakannasgor&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" />
-</div>
-
----
-
-## 💬 Quote
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
 </div>
 
 ---
